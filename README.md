@@ -76,3 +76,4 @@ To customize the syntax highlighting colors:
 ## Technical Details
 
 The extension highlights text dynamically by creating a synchronized `<pre>` element layer styled exactly like the target `<textarea>`. It sets the text color of the original `<textarea>` to transparent (keeping only the caret visible) and renders the colored syntax on the `<pre>` layer directly underneath. It listens for `input`, `scroll`, and window `resize` events to ensure perfect pixel alignment between the input cursor and the highlighted text.
+# abap-highlighter
