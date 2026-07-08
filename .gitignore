@@ -1,0 +1,27 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Chrome Extension keys
+*.pem
+
+# Packages (builds/archives)
+*.zip
+*.tar.gz
+*.rar
+
+# Node / Dependencies (if added later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDEs and Editors
+.idea/
+*.swp
+*.swo
+# .vscode/ # uncomment if you don't want to commit workspace settings

@@ -1,0 +1,31 @@
+.abap-hl-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.abap-hl-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  border: none;
+  pointer-events: none;
+  overflow: hidden;
+  white-space: pre;
+  z-index: 0;
+  box-sizing: border-box;
+}
+
+.abap-hl-source {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  color: transparent !important;
+  caret-color: #000 !important;
+}
+
+.abap-kw   { color: #0000FF; font-weight: bold; }
+.abap-str  { color: #008000; }
+.abap-num  { color: #B5651D; }
+.abap-cmt  { color: #808080; font-style: italic; }
+.abap-op   { color: #000000; }
